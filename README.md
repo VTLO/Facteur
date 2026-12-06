@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/banner.svg" alt="Facteur" width="100%"></p>
+
 # Facteur
 
 Facteur is an Android HTTP client for testing your own APIs and web services — in the spirit
